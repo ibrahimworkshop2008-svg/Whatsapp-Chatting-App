@@ -1,0 +1,139 @@
+* {
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.container {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(130deg , rgb(103, 103, 187), rgb(67, 194, 67));
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.box {
+   width: 45%;
+   height: 90%;
+   border-radius: 10px;
+   position: relative;
+   box-shadow: 10px 10px 19px -2px rgba(0,0,0,0.15);
+}
+
+.chart {
+   height: 100%;
+   width: 100%;
+   overflow-y: auto;
+   padding: 20px;
+
+}
+
+.chart .man {
+    display: flex;
+    height: 30px;
+    min-width: 70px;
+    max-width: 100%;
+    background-color: #075e54;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3px 5px;
+    padding-left: 10px;
+    margin-top: 10px;
+}
+
+.chart .man h1 {
+    font-size: 16px;
+    color: whitesmoke;
+
+}
+
+.chart .man i {
+    color: #25d366;
+}
+
+
+
+.box .form {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 50px;
+  z-index: 11;
+
+}
+
+.box .form input {
+    width: 100%;
+    height: 100%;
+    border-bottom-left-radius: 10px;
+    border-top-right-radius: 70px;
+    border: none;
+    outline: none;
+    padding-left: 15px;
+    font-size: 20px;
+    background-color: 	#128c7e;
+    color: white;
+}
+
+.box .form input::placeholder {
+    color: white;
+}
+
+
+.box .form button {
+    margin: 0px 20px;
+    height: 70%;
+    width: 90px;
+     border: none;
+    outline: none;
+  border-top-left-radius: 20px;
+  font-size: 16px;
+  font-weight: 400;
+  background-color: #25d366;
+  color: white;
+  cursor: pointer;
+
+}
+
+.curve {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.curve span {
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: orange;
+    color: antiquewhite;
+}
+
+
+
+.box1 {
+    background-image: url("https://images.unsplash.com/photo-1761375002691-c86d054e96be?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870");
+    background-size: cover;
+    background-position: center;
+}
+
+
+.box2 {
+    background-image: url("https://images.unsplash.com/photo-1761335044629-611c11976356?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=870");
+    background-size: cover;
+    background-position: center;
+}
+
+
+
